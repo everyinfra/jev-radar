@@ -213,3 +213,9 @@ EveryInfra 全部仓库（含未公开的网关仓，只统计数量）每天的
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/readme-stats/activity-zh-light.svg">
   <img alt="EveryInfra 全部仓库每天的提交和每周的发版" src="docs/assets/readme-stats/activity-zh-light.svg" width="100%">
 </picture>
+
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
