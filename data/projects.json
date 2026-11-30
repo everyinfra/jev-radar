@@ -9,7 +9,7 @@
       "score"
     ],
     "generated_at": "2026-09-19",
-    "total_curated": 3195,
+    "total_curated": 3233,
     "sources": [
       "awesome-typesafe",
       "awesomejev.com",
@@ -65209,6 +65209,791 @@
         "method": 0.9,
         "confidence": "artifact-inspected",
         "verified_at": "2026-11-29"
+      }
+    },
+    {
+      "name": "jevon",
+      "author": "murabcd",
+      "category": "content-scoring",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/murabcd/jevon",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "React + AI SDK 的消息分类看板，Jev 给每条消息分类并显示置信度",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev-routing",
+      "author": "createrW",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/createrW/jev-routing",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "本地企业 LLM 网关 MVP：受限 Key、预留后结算的额度账本，按 Jev 意图分类选模型",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev-omp",
+      "author": "junkaleb-hash",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/junkaleb-hash/jev-omp",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "OMP 扩展：每次派子代理时由 Jev 选模型，并在多个订阅间平衡额度",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev-command-guard",
+      "author": "yellowandrew23",
+      "category": "agent-safety",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/yellowandrew23/jev-command-guard",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Jev 判断 agent 能否执行某条 shell 命令，附评测框架",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "Jev-Devfest-Tarija",
+      "author": "Kevinho71",
+      "category": "community",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/Kevinho71/Jev-Devfest-Tarija",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "DevFest Tarija 西语 Jev 工作坊项目，三道练习已解好",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "note-001",
+      "author": "woollard",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/woollard/note-001",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "研究笔记：在 Jev 上检测决策是否随输入变化，含刺激、提示词和冻结观测",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "samantha_ai",
+      "author": "theAfricanQuant",
+      "category": "voice",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/theAfricanQuant/samantha_ai",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "语音优先的语言学习伴侣：Gemini Live 负责对话，Jev 做 System-1 决策层",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "home-bot",
+      "author": "Varshneyabhushan",
+      "category": "robotics",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/Varshneyabhushan/home-bot",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "在 Discord 发消息控制 Home Assistant，Jev 判断消息对应哪条命令",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "data-eng-agent-team",
+      "author": "michael-eng-ai",
+      "category": "agent-safety",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/michael-eng-ai/data-eng-agent-team",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "数据工程 agent 团队（LangGraph），Jev 作为可选的第二道质量闸门",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "PetProject",
+      "author": "Intranet-Explorer",
+      "category": "game",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/Intranet-Explorer/PetProject",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "浏览器里由本地 LLM 驱动的小生物之家，用 Jev 1.14 做了约 12 万次性格测试",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "Qwen-Audio-Jev",
+      "author": "QwenAudio",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+      "tweet": "https://x.com/thePandaily/status/2127228014757023790",
+      "stars": 26,
+      "one_liner": "千问语音团队开源的 Jev 式音频决策模型：音频+问题+答案空间一次前向出概率（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "Jev-Ran",
+      "author": "Magier",
+      "category": "agent-safety",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/Magier/Jev-Ran",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "驱动 Ran 对 Kubernetes 做对抗演练的 agent 循环，Jev 作决策模型",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev",
+      "author": "syt-nju",
+      "category": "clone",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/syt-nju/jev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "面向 Jev-like 决策模型的评测方案、中文迁移训练与推理加速工具集（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "vej",
+      "author": "kapilcdave",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/kapilcdave/vej",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "「反向 Jev」：从 Jev 输出概率反推最可能的输入 JSON，支持实时 Jev API（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "JEV-Street",
+      "author": "agcodester",
+      "category": "trading",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/agcodester/JEV-Street",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "一群分析师 agent 用 Jev 回答可检验的问题，预测股价一个季度后的位置",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "pi-ask-jev",
+      "author": "nathanjhahn",
+      "category": "sdk",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/nathanjhahn/pi-ask-jev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Pi 的独立 ask_jev 工具：让 Jev 评估文件、命令输出并返回类型化答案",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "omp-jev-router",
+      "author": "jerryfane",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/jerryfane/omp-jev-router",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "按语义和额度在 Opus 与 Gemini 之间路由 OMP 子代理，由 Jev 判断",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "Anything-Jev-knowledge",
+      "author": "RNA4219",
+      "category": "community",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/RNA4219/Anything-Jev-knowledge",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Jev 与相关判断模型的日文资料集：一手出处、调研报告与对比研究",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev-dino-automation",
+      "author": "Anil567849",
+      "category": "game",
+      "primitives": [
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/Anil567849/jev-dino-automation",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Playwright + Jev 玩 Chrome 恐龙游戏，最高速下过万分",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev-pr-sec-bench",
+      "author": "somuai",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/somuai/jev-pr-sec-bench",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "针对 Jev /v1/systemone 的 PR 与 MCP 路由器的提示注入与校准基准",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "Jev-Agent-auto-ocastration",
+      "author": "ysu7120-lab",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/ysu7120-lab/Jev-Agent-auto-ocastration",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "JAO：韩语优先的意图路由标准与 Claude Code 实现，由 Jev 定每个请求的模型和深度",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "readiness-agent",
+      "author": "theco2de",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/theco2de/readiness-agent",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "DeepAgents + Jev 的韩语审查准备状态 RAG agent，LLM 前后加 Jev 判断",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "ocr-consensus-mcp",
+      "author": "ryanhyma",
+      "category": "data-infra",
+      "primitives": [
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/ryanhyma/ocr-consensus-mcp",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "双 OCR 引擎出候选，由 MiniCPM-OCR-Jev 打分选结果的 MCP 服务（用的是非官方 Jev 式模型）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "portable-crm-classification-kit",
+      "author": "yyeret",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/yyeret/portable-crm-classification-kit",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "与 CRM 无关的线索补全和分类工具包：脚本→Haiku/Jev 有界分类→LLM 复核",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "krittika-gate",
+      "author": "somuai",
+      "category": "code-quality",
+      "primitives": [
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/somuai/krittika-gate",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "确定性检查 + Jev 的仓库分诊、AST 反垃圾代码和失败即关闭的 PR 就绪闸门",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "opencode-tier-router",
+      "author": "bsauvajon",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/bsauvajon/opencode-tier-router",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "OpenCode V2 插件：auto 会话里每个请求按 Jev 建议选模型和档位",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "llm-chat",
+      "author": "serkanmulayim",
+      "category": "eval",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/serkanmulayim/llm-chat",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "oMLX 的本地聊天与决策模型测试界面，可手动试 Jev 式 yes/no、选项、打分（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "llm-finetuning",
+      "author": "JUn1c0rn",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/JUn1c0rn/llm-finetuning",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "7B 大模型微调学习库，含单步 logits 的 Jev 式校准决策模型工具（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "cpa-decision",
+      "author": "abix5",
+      "category": "sdk",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/abix5/cpa-decision",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "CLIProxyAPI v8 插件：按 System One 标准协议经代理提供 Jev 等决策模型",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "jev2structured",
+      "author": "rhiza-fr",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/rhiza-fr/jev2structured",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "用任意 OpenAI 兼容结构化输出端点回答 jev 的类型化决策 API（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "judge-jev",
+      "author": "fenrirlabsnl",
+      "category": "eval",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/fenrirlabsnl/judge-jev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "用决策原语搭评测，一次 systemOne 调用把每项检查判成通过/不通过",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "fast-jev-turning",
+      "author": "shengsuan",
+      "category": "compaction",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/shengsuan/fast-jev-turning",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Claude Code Hook：Jev 判断新请求与当前会话无关时提示开新会话",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "xingyun-jev-chat",
+      "author": "100779478",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/100779478/xingyun-jev-chat",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Windows 聊天回复辅助：本地 OCR 读屏，Jev 判断意图情绪，给三条候选回复，发送手动",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "ticket-triage-app",
+      "author": "soumyajitsurai",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/soumyajitsurai/ticket-triage-app",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "工单脱敏后由 Jev 分到团队和队列，路由允许时才让 OpenAI 起草回复",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "MacSweep",
+      "author": "skyjuice",
+      "category": "vertical",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/skyjuice/MacSweep",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "原生 macOS Gmail 清理器，Jev 给每个发件人分类，退订并归档可撤销",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "torise",
+      "author": "satoshi3128",
+      "category": "vertical",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/satoshi3128/torise",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "家电说明书 RAG，Jev 在前后做判断闸门，跳过不必要的检索和生成",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "schrodingers-linux-box",
+      "author": "ashukirtania",
+      "category": "agent-safety",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ashukirtania/schrodingers-linux-box",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Firecracker 沙箱引爆实验室，Jev 毫秒级给行为打分（Fly.io Hacksgiving 参赛）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "firstpass",
+      "author": "GrimTech",
+      "category": "eval",
+      "primitives": [
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/GrimTech/firstpass",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "黑客松评委初筛 agent：读参赛代码，逐条规则问 Jev",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": 0.9,
+        "confidence": "artifact-inspected",
+        "verified_at": "2026-11-30"
       }
     }
   ]
