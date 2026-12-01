@@ -9,7 +9,7 @@
       "score"
     ],
     "generated_at": "2026-09-19",
-    "total_curated": 3233,
+    "total_curated": 3312,
     "sources": [
       "awesome-typesafe",
       "awesomejev.com",
@@ -65994,6 +65994,1605 @@
         "method": 0.9,
         "confidence": "artifact-inspected",
         "verified_at": "2026-11-30"
+      }
+    },
+    {
+      "name": "verdict",
+      "author": "PyModel",
+      "category": "alternative-runtime",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/PyModel/verdict",
+      "tweet": null,
+      "stars": 25,
+      "one_liner": "macOS 菜单栏应用，在 Apple 芯片上本地跑 Decider v1.3 决策模型，兼容 /v1/systemone 接口（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "MemJev",
+      "author": "jhq1234",
+      "category": "research",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/jhq1234/MemJev",
+      "tweet": null,
+      "stars": 4,
+      "one_liner": "MemJev 论文代码：训练 Jev 式模型做带循环视觉记忆的分层动作策略（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "B",
+        "method": "description-level",
+        "confidence": 0.75,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-ai",
+      "author": "etha09",
+      "category": "platform",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/etha09/jev-ai",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "第三方 Jev 试用站 jev-ai.org：在网页里问是非、选择、打分题（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-gateway",
+      "author": "FraktalDeFiDAO",
+      "category": "agent-infra",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/FraktalDeFiDAO/jev-gateway",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "容器化共享网关，把 TypeSafe Jev API 以 MCP + REST 同时开给多个编码 agent",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-router",
+      "author": "shabbirdwd53",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/shabbirdwd53/jev-router",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Spring Boot + Spring AI 的 LLM 路由：Jev 一次答四个类型化问题决定由哪个模型回答",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-modality-weighting",
+      "author": "ZEO1122",
+      "category": "research",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ZEO1122/jev-modality-weighting",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "抑郁检测研究：让 jev-1.13.0 评估文本/音频/视觉描述的信息量，换算成多模态权重",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-review",
+      "author": "cntryl",
+      "category": "code-quality",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/cntryl/jev-review",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "本地 TypeScript CLI，用 Jev 做类型化的对抗式代码审查",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "HarmonyMobileJev",
+      "author": "Hust1037",
+      "category": "browser-agent",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Hust1037/HarmonyMobileJev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "鸿蒙 NEXT 版 MobileJev：Jev 驱动 hdc+uitest 点击，做应用安全与隐私合规审计",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "churn-reason-detector",
+      "author": "aatirar",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/aatirar/churn-reason-detector",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Claude skill + Jev：从通话记录里分桶客户流失原因，再由 Claude 核对引文",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-triz-ruby",
+      "author": "Sudeyazicii",
+      "category": "education",
+      "primitives": [
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Sudeyazicii/jev-triz-ruby",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "土耳其课程作业：TRIZ 创新算法 + Jev 的 Ruby 工具",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "guven-katmani",
+      "author": "HakanKoco",
+      "category": "education",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/HakanKoco/guven-katmani",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "土耳其课程「Jev / System One 周」MVP：Jev 从固定候选池选答案，最终判定交给代码",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "opcua-ai-lab",
+      "author": "cKrys83",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/cKrys83/opcua-ai-lab",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "OPC UA 工业数据实验室，含经 OpenRouter 调 Jev 1.13 的判断引擎与基准脚本",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-dino",
+      "author": "jalalhussein1982",
+      "category": "game",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/jalalhussein1982/jev-dino",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "在线小游戏：Jev 在固定步长的沙漠跑酷里选 JUMP 或 WAIT",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Ruby-Yenilik-Algoritmas-",
+      "author": "Ali8183",
+      "category": "education",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Ali8183/Ruby-Yenilik-Algoritmas-",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "土耳其课程作业：Ruby 创新算法工具，判断模型默认 typesafe/jev",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "qwen-lora-banking77",
+      "author": "vishnugamini",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/vishnugamini/qwen-lora-banking77",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "BANKING77 上 Qwen3-0.6B LoRA 与开箱 Jev 对比：Jev 零样本 79.48%",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "yenilik-algoritmasi",
+      "author": "begumhandan",
+      "category": "education",
+      "primitives": [
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/begumhandan/yenilik-algoritmasi",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "土耳其课程作业：速度 + Jev(System 1) + TRIZ 的创新算法",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-ai-sdk-form-router",
+      "author": "vercel-labs",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/vercel-labs/jev-ai-sdk-form-router",
+      "tweet": null,
+      "stars": 20,
+      "one_liner": "Vercel Labs 示例：三个表单用 Jev 按上下文路由提交，拿不准时转给 LLM",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "verdict-mcp",
+      "author": "PyModel",
+      "category": "agent-safety",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/PyModel/verdict-mcp",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "给编码 agent 的类型化判断 MCP：核对说法、筛不可信文本、审补丁，后端为 Jev 兼容端点",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "blip-live-jev",
+      "author": "ambienttact",
+      "category": "research",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ambienttact/blip-live-jev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "BLIP-Live-Jev 论文项目页：为流式视频助手训练 Jev 式「要不要开口」决策控制器（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "ai-lab",
+      "author": "AdrianSalvador21",
+      "category": "eval",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/AdrianSalvador21/ai-lab",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "本地评分实验室：同一批候选人分别用现有 OpenAI 提示和 Jev 打分，比速度与一致性",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Keys-to-Effective-Listening",
+      "author": "mwatkins03-netizen",
+      "category": "education",
+      "primitives": [
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/mwatkins03-netizen/Keys-to-Effective-Listening",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "单文件倾听课程原型，学员可选开启 Jev 点评每日反思",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-router",
+      "author": "jumakuyevferhat-source",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/jumakuyevferhat-source/jev-router",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "一次 Jev 调用答四题，把业务消息分给处理器、人工或 Claude",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "magento2-llm-systemone",
+      "author": "hryvinskyi",
+      "category": "sdk",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/hryvinskyi/magento2-llm-systemone",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Magento 2 LLM 模块的 systemone 协议类型化问答服务",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-image",
+      "author": "yamatatsu",
+      "category": "research",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/yamatatsu/jev-image",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Jev 图像识别能力的实验 monorepo",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "needle-decision",
+      "author": "26medias",
+      "category": "clone",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/26medias/needle-decision",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "基于 Cactus Needle 3 的小型本地决策模型，含 Open-Jev Choice 头（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "yenilik-motoru",
+      "author": "zeynepyardimci",
+      "category": "education",
+      "primitives": [
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/zeynepyardimci/yenilik-motoru",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "土耳其课程作业：TRIZ 39×39 矛盾矩阵 + TypeSafe Jev 的 Ruby 创新引擎",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "detector_caidas",
+      "author": "dracero",
+      "category": "vertical",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/dracero/detector_caidas",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "老人跌倒监测：RF-DETR 检测后用 Jev 看 2×2 时序网格区分跌倒与坐下",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "ask-jev",
+      "author": "201549BL",
+      "category": "content-scoring",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/201549BL/ask-jev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "X 机器人：被 @ 时收集上游对话，GPT 拟题、Jev 判定",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Keel_Skill",
+      "author": "OptikToolsGit",
+      "category": "agent-safety",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/OptikToolsGit/Keel_Skill",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Claude Code 桌面版实时监看：145 条 Jev 检查发现跑偏、编规则、假证据",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Decision-Model-for-Trans",
+      "author": "ZHYXNJD",
+      "category": "research",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ZHYXNJD/Decision-Model-for-Trans",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "交通决策研究代码：用 Jev 与 GPT Decisions 做出行方式选择等两项任务",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "AI-support-ticket-routing-workflow",
+      "author": "GoobinJung",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/GoobinJung/AI-support-ticket-routing-workflow",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "n8n + Gmail + Jev 把校园工单按部门和优先级分流",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "rsi-anytime",
+      "author": "hhxpoint",
+      "category": "clone",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/hhxpoint/rsi-anytime",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "RSI-Jev 的独立后续研究：单张 A100 学习何时停止的 anytime 类型化决策（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "nerdsnipe-feed",
+      "author": "lyramakesmusic",
+      "category": "content-scoring",
+      "primitives": [
+        "noul"
+      ],
+      "status": "live",
+      "url": "https://github.com/lyramakesmusic/nerdsnipe-feed",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "监听 X 账号、LLM 评推文，在阈值处用 Jev 做平局裁决后发到 Discord",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "eventum-jev-benchmark",
+      "author": "AlenKabdislam",
+      "category": "eval",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/AlenKabdislam/eventum-jev-benchmark",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "SROIE 收据校验基准：Jev 1.14.0 对 GPT-4.1 mini，同接受率比误接受率",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "readers-not-forecasters",
+      "author": "yc-thirteen",
+      "category": "research",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/yc-thirteen/readers-not-forecasters",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "课程论文代码与预注册：Jev 与 Claude 读新闻做加密币判断",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Jev-used-",
+      "author": "ybride33-dot",
+      "category": "agent-infra",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ybride33-dot/Jev-used-",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Celo 主网跑腿 agent：Jev 选下一步（登录、付费搜索、汇报、停止）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "tri-agent-hub",
+      "author": "zheznanohana",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/zheznanohana/tri-agent-hub",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Claude Code / Codex / Antigravity 三 CLI 并联编排，JevRouter 决定委派",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "DiverMix",
+      "author": "huangshd26",
+      "category": "research",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/huangshd26/DiverMix",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "DiverMix：Jev 对 LoRA 专家描述卡算 Choice 概率，免训练路由组合",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "ticket-triage-backend",
+      "author": "kartik0209",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/kartik0209/ticket-triage-backend",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "工单分诊后端：Jev 定类别与优先级，不足 50% 把握转人工",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "simple-rag",
+      "author": "Pbharathwajan",
+      "category": "education",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Pbharathwajan/simple-rag",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "RAG Arcade 教学项目，第 5 关用 Jev 做重排",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "system1-paper-testbed",
+      "author": "hollosigergely",
+      "category": "research",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/hollosigergely/system1-paper-testbed",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "论文测试床：System One 模型（含 Jev）零样本网络异常检测",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-with-star-rating",
+      "author": "Gui-Rigaud",
+      "category": "eval",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Gui-Rigaud/jev-with-star-rating",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "计算创造力课程实验：Jev 与两个 JSON 输出 LLM 比星级评价",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "skip-hybrid",
+      "author": "appcessorize",
+      "category": "content-scoring",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/appcessorize/skip-hybrid",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "播客跳广告：端侧模型初筛、Gemini 复核，以 Jev 标注为基准",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "decision-rag",
+      "author": "nibura2002",
+      "category": "research",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/nibura2002/decision-rag",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "DecisionRAG 日本隐私法复现：无检索器，Jev 沿文档树逐层判定找证据",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "nutriverse",
+      "author": "puppalasatish",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/puppalasatish/nutriverse",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "端侧 AI 饮食健康应用，Jev 作为可选云端意图引擎",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-as-judge",
+      "author": "surajmhaske02",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/surajmhaske02/jev-as-judge",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "JEV-as-a-Judge：有把握就接受、不确定才升级给推理 LLM 或人工",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "msx",
+      "author": "vsletten",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/vsletten/msx",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "运维记录工具，评估环节可选规则或 TypeSafe Jev 判断",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "boxswitch",
+      "author": "Kavsiii",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Kavsiii/boxswitch",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "小场馆票务咨询路由，可选 --jev 用 Jev 做类型化分类",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "n8n-2027",
+      "author": "swoday",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/swoday/n8n-2027",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "重做的 n8n 自动化：客服草稿、夜间询问、预约回复，由 Jev 判意图与紧急度",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "piclyric",
+      "author": "vjavalagi",
+      "category": "creative",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/vjavalagi/piclyric",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "上传照片，Jev 判定歌词是否指向画面内容，从 Spotify 歌单挑歌",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "PVSC-Agent",
+      "author": "wwwaiting-a",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/wwwaiting-a/PVSC-Agent",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "光储充电站数字孪生，可选 Jev 快速决策层",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "skills",
+      "author": "shagwich",
+      "category": "agent-infra",
+      "primitives": [
+        "noul"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/shagwich/skills",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Claude Code skills 合集，含用 Jev 给应用记录打标的 jevmind",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "james-job-launch-toolkit",
+      "author": "mrodgersjs-web",
+      "category": "productivity",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/mrodgersjs-web/james-job-launch-toolkit",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "求职启动工具包：岗位按 40 项问卷打分，Jev 闸门留回执",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "unmail",
+      "author": "FelixFolkebrant",
+      "category": "productivity",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/FelixFolkebrant/unmail",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "邮件整理：Jev → LLM 两段分类，只有高把握的无关邮件跳过抽取",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jetson-tev-cluster-whitepaper",
+      "author": "n0ctilucent",
+      "category": "clone",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/n0ctilucent/jetson-tev-cluster-whitepaper",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "白皮书：在 NVIDIA Jetson 集群上跑 Tev 决策模型，走 Jev System 1 协议（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "t3-intake",
+      "author": "LYJW131",
+      "category": "code-quality",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/LYJW131/t3-intake",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "GitHub Issues 接收编排：jev-1.14.0 四维分诊 + 三档阈值路由",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "complaint-router-copilot",
+      "author": "manea",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/manea/complaint-router-copilot",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "零样本投诉路由与人工在环 Copilot，按客户 YAML 动态生成 Jev 问题",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "rust-dynamic-capability-orchestrator",
+      "author": "lmzuccarelli",
+      "category": "agent-infra",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/lmzuccarelli/rust-dynamic-capability-orchestrator",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Rust 本地能力编排运行时，可选 Jev 适配器做能力路由",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "typesafe-sdk-rs",
+      "author": "safvan-husain",
+      "category": "sdk",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/safvan-husain/typesafe-sdk-rs",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "按官方 TS SDK v0.7.0 移植的 Rust 异步客户端（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "akram-site",
+      "author": "BarriBarri20",
+      "category": "productivity",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/BarriBarri20/akram-site",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "个人求职站，/agent 用 Jev 路由与岗位匹配检查",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "octofeed",
+      "author": "Alexandredc",
+      "category": "content-scoring",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Alexandredc/octofeed",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "晨间技术资讯：RSS 与 X 摘要后可选 Jev 排序",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "mypet",
+      "author": "Leehow",
+      "category": "creative",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/Leehow/mypet",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "macOS 桌面电子宠物，可选 Jev 做快速决策与搜索结果筛选",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev4net",
+      "author": "NicolasFloresF",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/NicolasFloresF/jev4net",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "jev4net 论文代码：System-1 决策模型在网络优化任务上的基准",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "JevSched-release",
+      "author": "wobudaoa",
+      "category": "research",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/wobudaoa/JevSched-release",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "JevSched 论文仓库：用预训练 System One 模型免训练解车间调度（代码待发）",
+      "metrics": null,
+      "verification": {
+        "tier": "B",
+        "method": "description-level",
+        "confidence": 0.75,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "myjev",
+      "author": "plmxx",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/plmxx/myjev",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "从零复现 Jev 式一次前向类型化决策模型：数据、MLX/PyTorch 训练与评测（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "iqa",
+      "author": "arda92a",
+      "category": "clone",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/arda92a/iqa",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "Jev-IQA：用 Jev 式校准决策头做图像质量评估，一次前向出所有任务（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "doc-extract-eval",
+      "author": "demian-arenas",
+      "category": "eval",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/demian-arenas/doc-extract-eval",
+      "tweet": null,
+      "stars": 0,
+      "one_liner": "OOXML 抽取服务与预注册评测，typesafe/jev-1.14 作 System-1 路由",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "actual-jev",
+      "author": "acifani",
+      "category": "vertical",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/acifani/actual-jev",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "用 Jev 给 Actual 记账软件的交易自动分类",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "don-bot",
+      "author": "aegntic",
+      "category": "agent-infra",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/aegntic/don-bot",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "本地自主软件工厂：1 主 4 专家 worktree，System-One Jev 做决策",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-stars",
+      "author": "AkashPriyadarshii",
+      "category": "data-infra",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/AkashPriyadarshii/jev-stars",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "把 GitHub 星标仓库变成 agent 上下文的 Rust CLI，缓存 Jev 标签",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "persuasion-skills",
+      "author": "benjaminjackson",
+      "category": "content-scoring",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/benjaminjackson/persuasion-skills",
+      "tweet": null,
+      "stars": 2,
+      "one_liner": "Claude Code 插件：用 Jev 按十四轴规则给说服性文案打分",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "OpenJev",
+      "author": "ejhshen",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice",
+        "score"
+      ],
+      "status": "live",
+      "url": "https://github.com/ejhshen/OpenJev",
+      "tweet": null,
+      "stars": 27,
+      "one_liner": "OpenJev-4B：基于 Qwen3.5-4B 的开源 Jev 复现（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-sentiment",
+      "author": "lens365",
+      "category": "clone",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/lens365/jev-sentiment",
+      "tweet": null,
+      "stars": 2,
+      "one_liner": "Qev 情感与校准决策实验，发布 jev-sentiment 0.8B/4B 模型（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "Mercury-Agent-featuring-Jev",
+      "author": "ms1963",
+      "category": "agent-infra",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/ms1963/Mercury-Agent-featuring-Jev",
+      "tweet": null,
+      "stars": 2,
+      "one_liner": "自托管 TypeScript agent 平台，内置类型化 Jev 决策引擎",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "system-one",
+      "author": "nipunbatra",
+      "category": "education",
+      "primitives": [
+        "choice"
+      ],
+      "status": "live",
+      "url": "https://github.com/nipunbatra/system-one",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "讲座：System 1 决策模型（以 Jev 为例）的幻灯片与 Colab",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "trend-radar-jev-treg",
+      "author": "pnguyennhatha-ux",
+      "category": "vertical",
+      "primitives": [
+        "score"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/pnguyennhatha-ux/trend-radar-jev-treg",
+      "tweet": null,
+      "stars": 2,
+      "one_liner": "Trend Radar 分支，加 Jev/Treg skill 做电商与广告情报",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-switch",
+      "author": "putraridho",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/putraridho/jev-switch",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "终端编码 agent：Jev 在多家订阅间按轮路由、故障切换",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "lev",
+      "author": "splunk",
+      "category": "clone",
+      "primitives": [
+        "noul",
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/splunk/lev",
+      "tweet": null,
+      "stars": 1,
+      "one_liner": "Lev-3B：面向日志分析的开放 System One 决策模型，与 Jev 对比（非官方）",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
+      }
+    },
+    {
+      "name": "jev-intent-classification",
+      "author": "viniciusfinger",
+      "category": "routing",
+      "primitives": [
+        "choice"
+      ],
+      "status": "prototype",
+      "url": "https://github.com/viniciusfinger/jev-intent-classification",
+      "tweet": null,
+      "stars": 3,
+      "one_liner": "Python 版 Jev 意图分类示例",
+      "metrics": null,
+      "verification": {
+        "tier": "A",
+        "method": "artifact-inspected",
+        "confidence": 0.9,
+        "verified_at": "2026-12-01"
       }
     }
   ]
