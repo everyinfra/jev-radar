@@ -800,3 +800,4 @@ u/Nedomas,[supercorp-ai/supercov](https://github.com/supercorp-ai/supercov),Rust
 - **2026-12-08 19:00**:无新增(已扫 GitHub / X / 五个目录站)。X / 目录站线索（Gemini） 失败,已跳过。1142 个候选顺延到下一班(超过单班上限或 Gemini 没给结果)。本轮由本机脚本 com.everyinfra.jev-radar 跑(Gemini 判断、脚本核 README),不收 2 个。
 - **2026-12-09 19:00**:无新增(已扫 GitHub / X / 五个目录站)。X / 目录站线索（Gemini） 失败,已跳过。1516 个候选顺延到下一班(超过单班上限或 Gemini 没给结果)。本轮由本机脚本 com.everyinfra.jev-radar 跑(Gemini 判断、脚本核 README),不收 0 个。
 - **2026-12-10 19:00**:无新增(已扫 GitHub / X / 五个目录站)。X / 目录站线索（Gemini） 失败,已跳过。1859 个候选顺延到下一班(超过单班上限或 Gemini 没给结果)。本轮由本机脚本 com.everyinfra.jev-radar 跑(Gemini 判断、脚本核 README),不收 2 个。
+- **2026-12-11 19:00**:无新增(已扫 GitHub / X / 五个目录站)。X / 目录站线索（Gemini） 失败,已跳过。2186 个候选顺延到下一班(超过单班上限或 Gemini 没给结果)。本轮由本机脚本 com.everyinfra.jev-radar 跑(Gemini 判断、脚本核 README),不收 0 个。
