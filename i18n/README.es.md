@@ -39,11 +39,11 @@ Lo que lo puso en boca de todo el mundo en la comunidad de desarrollo: latencia 
 
 En sus primeros cinco días, el ecosistema Jev superó los **1,000 repositorios** (más de 21,600 estrellas al cuarto día). Jev Radar es un intento independiente de responder con evidencia a una sola pregunta: **¿qué está construyendo de verdad la gente con esto?**
 
-Cada caso se verificó contra una fuente primaria: un repositorio que abrimos, una demo en vivo que probamos o la publicación original de su autoría. Nada de rumores ni de listas infladas. Desde el 2026-09-19 un barrido automático (GitHub · X · cinco directorios de la comunidad) recoge candidatos; lo nuevo se verifica, se califica y se sube al repositorio. Último escaneo: 11-12-2026.
+Cada caso se verificó contra una fuente primaria: un repositorio que abrimos, una demo en vivo que probamos o la publicación original de su autoría. Nada de rumores ni de listas infladas. Desde el 2026-09-19 un barrido automático (GitHub · X · cinco directorios de la comunidad) recoge candidatos; lo nuevo se verifica, se califica y se sube al repositorio. Último escaneo: 12-12-2026.
 
 ## Por qué puedes fiarte
 
-Cada entrada estructurada del registro (108 en el primer lote del 2026-09-19, 3,844 tras el último barrido del 2026-12-11) lleva un bloque `verification` asignado durante la investigación:
+Cada entrada estructurada del registro (108 en el primer lote del 2026-09-19, 3,844 tras el último barrido del 2026-12-12) lleva un bloque `verification` asignado durante la investigación:
 
 | Nivel | Confianza | Cómo se gana |
 |---|---|---|
