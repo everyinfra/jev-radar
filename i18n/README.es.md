@@ -97,9 +97,9 @@ Jev Radar lo inició y lo mantiene [EveryInfra](https://everyinfra.com/es?utm_so
 
 ### Actividad de desarrollo
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts stopped updating on 2026-12-14 -->
 
-Commits por día en todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos), y versiones por semana. El gráfico se regenera cada día y muestra su hora de actualización.
+Commits por día en todos los repositorios de EveryInfra, incluido el gateway privado (solo recuentos), y versiones por semana. El gráfico dejó de actualizarse el 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/readme-stats/activity-es-dark.svg">

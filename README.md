@@ -116,9 +116,9 @@ Jev Radar is initiated and maintained by [EveryInfra](https://everyinfra.com) �
 
 #### Shipping activity
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts stopped updating on 2026-12-14 -->
 
-Commits per day across all EveryInfra repositories, including the private gateway (counts only), and releases per week. The chart is regenerated every day and prints its update time.
+Commits per day across all EveryInfra repositories, including the private gateway (counts only), and releases per week. The chart stopped updating on 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-stats/activity-en-dark.svg">
@@ -204,9 +204,9 @@ Jev Radar 由 [EveryInfra](https://everyinfra.com) 发起并维护——面向 A
 
 #### 提交活跃度
 
-<!-- readme-stats: charts are regenerated daily, do not edit by hand -->
+<!-- readme-stats: charts stopped updating on 2026-12-14 -->
 
-EveryInfra 全部仓库（含未公开的网关仓，只统计数量）每天的提交和每周的发版。图每天重新生成，图上写着更新时间。
+EveryInfra 全部仓库（含未公开的网关仓，只统计数量）每天的提交和每周的发版。图停在 2026-12-14，不再更新。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-stats/activity-zh-dark.svg">
