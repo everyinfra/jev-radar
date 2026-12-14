@@ -44,12 +44,12 @@ The pitch that took over developer Twitter: **70–500 ms** end-to-end latency, 
 
 Four days after launch, the Jev ecosystem crossed **1,000 repositories** within five days (21,600+ stars at day 4). Jev Radar is an independent attempt to answer one question with evidence: **what is the world actually building with this thing?**
 
-Every case here was verified against a primary source — a repository we opened, a live demo we hit, or the author's original post. No hearsay, no listicle padding. Since 2026-09-19 an automated sweep (GitHub · X/Twitter · five community directories) has collected candidates; anything new is verified, graded, and committed — see *Last scan* below. Last scan: 2026-12-14.
+Every case here was verified against a primary source — a repository we opened, a live demo we hit, or the author's original post. No hearsay, no listicle padding. Since 2026-09-19 an automated sweep (GitHub · X/Twitter · five community directories) has collected candidates; anything new is verified, graded, and committed — see *Last scan* below. Scanning stopped after the 2026-12-14 run; the registry stays available as is.
 
 ### 📅 26 天推送日历 / 26-Day Scan Calendar(2026-09-19 → 10-14)
 
-09-19 至 10-14 每天至少一次真实提交,无一日中断;10-15 起由新的定时任务接续扫描。最近一次扫描:2026-12-14。每格为当日提交数(图例:`·` 0 `▁` 1-2 `▄` 3-5 `▆` 6-9 `█` 10+)。
-At least one real commit every day from 2026-09-19 to 10-14 — no gaps. Scanning continued from 10-15 on a new scheduler. Last scan: 2026-12-14.
+09-19 至 10-14 每天至少一次真实提交,无一日中断;10-15 起由新的定时任务接续扫描,2026-12-14 最后一次扫描后停止更新。每格为当日提交数(图例:`·` 0 `▁` 1-2 `▄` 3-5 `▆` 6-9 `█` 10+)。
+At least one real commit every day from 2026-09-19 to 10-14 — no gaps. Scanning continued from 10-15 on a new scheduler and stopped after the 2026-12-14 run.
 
 ```
 █ █                                        09-19:14  09-20:12
@@ -99,7 +99,7 @@ Original 2026-09-19 case-verification cohort: **38 × A · 70 × B · 0 × C** (
 | [`docs/jev-api-access-guide.zh.md`](./docs/jev-api-access-guide.zh.md) | **Jev API access guide** — waitlist walkthrough, the expedite-email trick, and no-wait alternatives (OpenRouter / Netlify / OpenJev / free playgrounds) |
 | [`skills/jev-radar-briefing/SKILL.md`](./skills/jev-radar-briefing/SKILL.md) | **One-file quickstart + daily-briefing skill** — drop into any SKILL.md-compatible agent for scheduled pulls and auto-generated digests; includes a no-agent shell script |
 
-**Last scan:** 2026-12-14. Every scan lands as a commit, with or without new entries; the registry stands at 4,535 entries as of the last scan.
+**Last scan:** 2026-12-14; scanning has stopped. Every scan landed as a commit, with or without new entries; the registry stands at 4,535 entries as of the last scan.
 **Sources swept:** awesome-typesafe · awesomejev.com (488 entries) · madewithjev.com (178 builds) · risetive.com/jev (98) · jevable.com · typesafeai.app · GitHub Search · X · Reddit · HN · V2EX/linux.do/Bilibili · YouTube · LinkedIn.
 
 ### Contributing
@@ -146,7 +146,7 @@ Jev 是 TypeSafe AI 于 **2026-09-15** 发布的首个 *System One* 模型。它
 
 发布 7 天,Jev 生态已突破 **2000 个仓库**。Jev Radar 想用证据回答一个问题:**大家到底在用它做什么?**
 
-这里收录的每个案例都核对过一手出处——我们打开过的仓库、访问过的线上 demo、或作者原帖。不收传闻,不凑数。2026-09-19 起,一套自动化巡检(GitHub · X · 五个社区目录站)负责收集候选,新东西先检验、再定级、然后提交进仓库,详见下方「最近扫描」。最近一次扫描:2026-12-14。
+这里收录的每个案例都核对过一手出处——我们打开过的仓库、访问过的线上 demo、或作者原帖。不收传闻,不凑数。2026-09-19 起,一套自动化巡检(GitHub · X · 五个社区目录站)负责收集候选,新东西先检验、再定级、然后提交进仓库,详见下方「最近扫描」。2026-12-14 最后一次扫描后停止更新,已收录的数据保留。
 
 ### 为什么可信
 
