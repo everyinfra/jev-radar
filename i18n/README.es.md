@@ -93,7 +93,7 @@ Contenido: **CC BY 4.0** · Datos: **CC0**. Investigación comunitaria independi
 
 ## Sobre EveryInfra (quién mantiene esto)
 
-Jev Radar lo inició y lo mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=jev-radar&utm_content=maintainer_note_es), infraestructura de datos públicos, búsqueda web y CAPTCHA para productos de IA. Un informe independiente se gana la confianza diciendo quién lo mantiene: los criterios editoriales, la calificación de confianza y los registros de barrido son públicos en este repositorio. Si tu proyecto con Jev necesita datos en vivo para decidir, mira el [plugin de código abierto para agentes](https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.es.md).
+Jev Radar lo inició y lo mantiene [EveryInfra](https://everyinfra.com/es?utm_source=github&utm_medium=readme&utm_campaign=jev-radar&utm_content=maintainer_note_es), infraestructura de datos públicos y búsqueda web para productos de IA. Un informe independiente se gana la confianza diciendo quién lo mantiene: los criterios editoriales, la calificación de confianza y los registros de barrido son públicos en este repositorio. Si tu proyecto con Jev necesita datos en vivo para decidir, mira el [plugin de código abierto para agentes](https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/i18n/README.es.md).
 
 ### Actividad de desarrollo
 
